@@ -1,0 +1,25 @@
+# Credenciales
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Dependencias
+node_modules/
+
+# Datos de usuarios
+data/
+logs/
+*.log
+*.db
+*.sqlite
+
+# Archivos temporales
+*.tmp
+*.bak
+*.zip
+
+# Entornos de desarrollo
+.worktrees/
+.vscode/
