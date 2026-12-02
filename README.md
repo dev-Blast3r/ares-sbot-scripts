@@ -1,4 +1,4 @@
-\# Ares sb0t Scripts
+# Ares sb0t Scripts
 
 
 
@@ -6,7 +6,7 @@ Colección de scripts personalizados para Ares Chat, desarrollados para sb0t Pyx
 
 
 
-\## Objetivo
+## Objetivo
 
 
 
@@ -30,29 +30,29 @@ Automatizar, administrar y mejorar la experiencia de los usuarios en las salas d
 
 
 
-\- Ares Reputation.
+- Ares Reputation.
 
-\- Agente de inteligencia artificial.
+- Agente de inteligencia artificial.
 
-\- Automatización de moderación.
+- Automatización de moderación.
 
-\- Estadísticas de actividad.
+- Estadísticas de actividad.
 
-\- Sistema de entretenimiento.
-
-
-
-\## Compatibilidad
+- Sistema de entretenimiento.
 
 
 
-\- Ares Chat.
-
-\- sb0t Pyxies.
+## Compatibilidad
 
 
 
-\## Proyecto
+- Ares Chat.
+
+- sb0t Pyxies.
+
+
+
+## Proyecto
 
 
 
