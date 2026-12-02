@@ -14,7 +14,7 @@ Automatizar, administrar y mejorar la experiencia de los usuarios en las salas d
 
 
 
-\## Scripts disponibles
+## Scripts disponibles
 
 
 
@@ -26,7 +26,7 @@ Automatizar, administrar y mejorar la experiencia de los usuarios en las salas d
 
 
 
-\## Próximos desarrollos
+## Próximos desarrollos
 
 
 
@@ -46,9 +46,11 @@ Automatizar, administrar y mejorar la experiencia de los usuarios en las salas d
 
 
 
-- Ares Chat.
+- Ares Chat Client.
 
 - sb0t Pyxies.
+
+- sb0t 4.1 o superior
 
 
 
